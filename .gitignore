@@ -1,0 +1,56 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
+*.log
+*.iml
+*.orig
+*.hprof
+
+# IDE
+.idea/
+.kotlin/
+*.ipr
+*.iws
+
+# Gradle / Android local state
+.gradle/
+.gradle-local/
+.android-local/
+local.properties
+
+# Build outputs
+build/
+**/build/
+.cxx/
+**/.cxx/
+.externalNativeBuild/
+captures/
+*.apk
+*.aab
+output-metadata.json
+
+# Signing / local secrets
+*.jks
+*.keystore
+keystore.properties
+
+# Kotlin / Java
+out/
+
+# Vendor reference repo leftovers
+vendor/FT8CN/
+vendor/ft8_lib/.clang-format
+vendor/ft8_lib/.gitignore
+vendor/ft8_lib/Makefile
+vendor/ft8_lib/common/audio.c
+vendor/ft8_lib/common/audio.h
+vendor/ft8_lib/common/wave.c
+vendor/ft8_lib/common/wave.h
+vendor/ft8_lib/demo/
+vendor/ft8_lib/ft4_ft8_public/
+vendor/ft8_lib/test/
+vendor/ft8_lib/utils/
+vendor/rtl_tcp_andro_ref/.git/
+vendor/rtl_tcp_andro_ref/.idea/
